@@ -1,0 +1,2 @@
+# Volley Stats Pro
+PWA de statistiques de volley senior, système 5-1. Activer GitHub Pages sur main / (root). Les données restent dans le navigateur. Export CSV recommandé. Tester hors connexion avant utilisation officielle.
